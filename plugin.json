@@ -1,0 +1,17 @@
+{
+  "name": "sql-jsonb-hybrid-modeling",
+  "displayName": "When and How to Model Semi-Structured JSONB Columns Safely (Khi nào và Cách Mô hình hóa Cột JSONB Bán cấu trúc An toàn)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/sql-jsonb-hybrid-modeling",
+  "homepage": "https://github.com/vbc-official",
+  "description": "When and How to Model Semi-Structured JSONB Columns Safely | Khi nào và Cách Mô hình hóa Cột JSONB Bán cấu trúc An toàn - Áp dụng mô hình lai quan hệ kết hợp JSONB trong PostgreSQL",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply sql-jsonb-hybrid-modeling (Khi nào và Cách Mô hình hóa Cột JSONB Bán cấu trúc An toàn) to my current task",
+    "Validate inputs and checklist for sql-jsonb-hybrid-modeling"
+  ]
+}
